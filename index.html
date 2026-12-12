@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QuillBird: the private AI medical scribe for your clinic</title>
-<meta name="description" content="QuillBird is an AI medical scribe that runs on your clinic's own laptops. Record a visit, transcribe it on the computer, and get a draft SOAP, H&P, progress or therapy note to review and paste into your EHR. Patient data never leaves your building.">
-<meta property="og:title" content="QuillBird: the private AI medical scribe for your clinic">
-<meta property="og:description" content="Record a visit, transcribe it on the laptop, and get a draft clinical note. Patient data never leaves your clinic.">
+<title>QuillBird: the private AI scribe for physical therapy clinics</title>
+<meta name="description" content="QuillBird is an AI scribe for physical therapy clinics that runs on your own laptops. Record a session and get a draft daily note, initial evaluation, progress report or discharge summary, with interventions and minutes, to review and paste into your EMR. Patient data never leaves your building.">
+<meta property="og:title" content="QuillBird: the private AI scribe for physical therapy clinics">
+<meta property="og:description" content="Record a PT session, get a draft note. Patient data never leaves your clinic.">
 <meta property="og:image" content="assets/screenshot.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -161,8 +161,8 @@ footer .sp{margin-left:auto}
         <span><i></i>Patient data stays in your building</span>
         <span><i></i>Encrypted, no tracking</span>
       </div>
-      <h1>The AI medical scribe that never leaves your clinic.</h1>
-      <p class="lede">Record a visit, transcribe it right on the laptop, and get a draft SOAP, H&amp;P, progress or therapy note to review and paste into your EHR. For Mac and Windows, with iPhone and iPad on the way.</p>
+      <h1>The AI scribe for physical therapy that never leaves your clinic.</h1>
+      <p class="lede">Record the session, and QuillBird drafts the daily note, evaluation, progress report or discharge summary, with every intervention and its minutes, ready to review and paste into your EMR. For Mac and Windows, with iPhone and iPad on the way.</p>
       <div class="cta">
         <a class="btn coral" href="#get">Get QuillBird for your clinic</a>
         <a class="btn line" href="#how">See how it works</a>
@@ -209,10 +209,10 @@ footer .sp{margin-left:auto}
   <section class="band">
     <div class="wrap split">
       <div>
-        <h2>Notes in the format you already write</h2>
-        <p class="lede" style="margin-top:18px">Five templates are built in, and we add specialty templates on request.</p>
+        <h2>Built for PT documentation</h2>
+        <p class="lede" style="margin-top:18px">Measurements with side and units, interventions with parameters and minutes, goals, and the skilled-care justification payers look for. Billing codes stay your call: QuillBird records the minutes, you assign the codes.</p>
         <div class="tpl">
-          <span>SOAP</span><span>History &amp; Physical</span><span>Progress</span><span>Therapy (DAP)</span><span>Patient summary</span>
+          <span>Daily note</span><span>Initial evaluation</span><span>Progress report / re-eval</span><span>Discharge summary</span><span>Patient home summary</span>
           <a class="more" href="#get" style="text-decoration:none"><span class="more">+ Request one</span></a>
         </div>
       </div>
@@ -300,7 +300,8 @@ footer .sp{margin-left:auto}
     ["What computer do I need?", "A recent Mac (Apple silicon) or Windows 10/11 laptop with 8 GB of memory or more. A 40-second clip transcribes in a few seconds on a typical laptop."],
     ["How good are the notes?", "With Claude, notes are strong drafts; fully offline notes depend on the local model you choose. Either way, every note is a draft: a clinician must review and edit it before it enters the record."],
     ["Does it integrate with my EHR?", "Today you copy the note, or one section at a time, into your EHR. Direct EHR export is on our roadmap."],
-    ["Can you add a template for my specialty?", "Yes. Physical therapy, dental, pediatrics, behavioral health and more: ask us when you request a demo."],
+    ["Does it handle orthopedic, neuro, pediatric and pelvic health PT?", "The templates follow standard PT documentation and capture whatever was said in the session. We add clinic-specific templates (for example pelvic health or vestibular) on request."],
+    ["Does it pick CPT codes?", "No. QuillBird lists each intervention with the minutes spent, so billing is quick, but the therapist assigns the codes. That keeps your documentation defensible in an audit."],
   ];
   document.getElementById("faq-list").innerHTML = faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 }
