@@ -1,5 +1,9 @@
 # quillbird.github.io
 
-The website for [QuillBird](https://github.com/rhk2yjps2y-dev/quillbird), the open-source AI medical scribe you can run yourself.
+The QuillBird website, served by GitHub Pages at https://quillbird.github.io.
 
-Edit the site in the main repository's [`site/`](https://github.com/rhk2yjps2y-dev/quillbird/tree/main/site) folder. The **Sync website** workflow copies it here daily, or immediately from the Actions tab.
+This repository is public (free GitHub Pages needs that), so keep only website files here:
+`index.html` and `assets/`. The product's source code lives in a private repository.
+
+To change the "Request a demo" button, set `CONTACT` near the end of `index.html` to a
+`mailto:` address or a booking page link.
