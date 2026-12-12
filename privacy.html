@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · QuillBird</title>
+<meta name="description" content="How QuillBird, its apps and its Chrome extension handle data. Patient data stays on your clinic's own computers.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Figtree";src:url("assets/figtree-latin.woff2") format("woff2");font-weight:400 800;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0a0a);--ink:light-dark(#0a0a0a,#f5f5f5);--muted:light-dark(#5c5f66,#a3a3a3);--line:light-dark(#e3e5e9,#262626);--sunk:light-dark(#f5f6f8,#141414);--brand:#1f5fd6;--font:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--font)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.01em;text-decoration:none;color:inherit}
+main{padding:48px 0 72px}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:22px;letter-spacing:-.01em;margin:40px 0 10px}
+p,li{color:var(--ink)}
+.muted{color:var(--muted)}
+ul{padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--sunk);font-weight:600}
+a{color:var(--brand)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">QuillBird</a></div></header>
+<main class="wrap">
+  <h1>Privacy policy</h1>
+  <p class="muted">Effective December 12, 2026</p>
+
+  <p>QuillBird is software that physical therapy clinics run on their own computers to draft clinical notes. This policy explains what data the QuillBird apps and the QuillBird Chrome extension handle, where it goes, and what we (the makers of QuillBird) can and can't see.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>Patient data (recordings, transcripts and notes) stays on the clinic's own computers. <b>We never receive it.</b></li>
+    <li>QuillBird has no analytics, tracking or advertising, and it doesn't sell or share data.</li>
+    <li>Patient data leaves the clinic's computer only if the clinic turns on a cloud AI service for writing notes. It then goes to that service under the clinic's own agreement with it (see below).</li>
+  </ul>
+
+  <h2>The QuillBird app</h2>
+  <p>The QuillBird app (for Mac, Windows and Chromebook) runs on the clinic's computer. It handles:</p>
+  <table>
+    <tr><th>Data</th><th>Where it goes</th><th>How long it's kept</th></tr>
+    <tr><td>Session audio</td><td>Transcribed on the computer, in memory. Never saved.</td><td>Discarded once transcribed</td></tr>
+    <tr><td>Transcripts and notes</td><td>Stored on the computer, encrypted with AES-256</td><td>Deleted automatically after 30 days by default, or sooner by the clinic</td></tr>
+    <tr><td>User accounts</td><td>Usernames and hashed passwords, stored on the computer</td><td>Until the clinic removes them</td></tr>
+    <tr><td>Audit log</td><td>Who signed in and which visits they opened, changed or deleted, stored on the computer</td><td>Kept by the clinic for its records</td></tr>
+  </table>
+  <p><b>Cloud AI (optional).</b> An administrator can choose to have notes written by Claude, a service from Anthropic. If they do, the transcript of each session is sent to Anthropic to write the note. This happens under the clinic's own account and agreement with Anthropic (a Business Associate Agreement is needed for patient data in the US). We don't receive this data. Clinics can instead keep everything on the computer by choosing the offline option.</p>
+
+  <h2>The QuillBird Chrome extension</h2>
+  <p>The extension shows QuillBird in Chrome's side panel and puts notes into the clinic's EMR. It works only together with the QuillBird app on the same computer.</p>
+  <ul>
+    <li><b>Health information:</b> the extension records session audio from the microphone and shows transcripts and notes. Audio goes straight to the QuillBird app on the same computer. Transcripts and notes come from that app.</li>
+    <li><b>Sign-in information:</b> after you sign in, the extension holds a session token for the QuillBird app.</li>
+    <li>The token and the current note are kept <b>only in memory</b>. They're never written to disk, web pages can't read them, and they're cleared when you sign out or close the browser.</li>
+    <li>The extension stores two settings on the device: the QuillBird app's address and the last note type you used.</li>
+    <li>The extension doesn't read the web pages you visit. When you choose to insert a note, it types that note into the text box you selected, and nothing else. It only does this on sites you've allowed.</li>
+    <li>The extension sends data only to the QuillBird app you sign in to. It doesn't send data to us or to anyone else, and loads no code from the internet.</li>
+  </ul>
+  <p>The extension's handling of user data complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Data is used only to provide the extension's single purpose of drafting notes and inserting them into the clinic's records. It's not used for advertising, not sold, not transferred except to the QuillBird app as described here, and not used to determine creditworthiness or for lending.</p>
+
+  <h2>This website</h2>
+  <p>quillbird.github.io is hosted by GitHub Pages. It sets no cookies and uses no analytics. GitHub may keep standard server logs (such as IP addresses) as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+  <h2>Clinics' responsibilities</h2>
+  <p>The clinic controls the patient data in QuillBird and decides how it's used. Clinics are responsible for getting patients' consent to record, for securing their computers, and for any agreements needed with services they choose to turn on. Questions about a patient's own data should go to their clinic.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this policy, we'll update this page and the date at the top. Material changes to how the extension handles data will be described in the extension's update notes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: contact us at the email address on QuillBird's Chrome Web Store listing or in your license agreement.</p>
+</main>
+<footer><div class="wrap">© 2026 QuillBird. All rights reserved.</div></footer>
+</body>
+</html>
