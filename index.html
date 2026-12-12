@@ -162,7 +162,7 @@ footer .sp{margin-left:auto}
         <span><i></i>Encrypted, no tracking</span>
       </div>
       <h1>The AI scribe for physical therapy that never leaves your clinic.</h1>
-      <p class="lede">Record the session, and QuillBird drafts the daily note, evaluation, progress report or discharge summary, with every intervention and its minutes, ready to review and paste into your EMR. For Mac and Windows, with iPhone and iPad on the way.</p>
+      <p class="lede">Record the session, and QuillBird drafts the daily note, evaluation, progress report or discharge summary, with every intervention and its minutes, ready to review and paste into your EMR. For Mac, Windows and Chromebook, with a Chrome extension that puts it right beside your EMR.</p>
       <div class="cta">
         <a class="btn coral" href="#get">Get QuillBird for your clinic</a>
         <a class="btn line" href="#how">See how it works</a>
@@ -225,7 +225,8 @@ footer .sp{margin-left:auto}
       <h2>Get QuillBird for your clinic</h2>
       <p class="lede" style="margin-top:14px">Licensed per laptop, with setup help and updates included. Tell us about your practice and we'll set up a demo.</p>
       <div class="plans">
-        <div class="plan"><h3>Desktop app</h3><p>Mac and Windows. Installs in minutes and runs offline. Each clinician signs in with their own account.</p></div>
+        <div class="plan"><h3>Desktop app</h3><p>Mac, Windows and Chromebook. Installs in minutes and runs offline. Each clinician signs in with their own account.</p></div>
+        <div class="plan"><h3>Chrome extension</h3><p>QuillBird in a side panel next to your EMR. Record, then insert each section of the note with one click.</p></div>
         <div class="plan"><h3>Your data, your building</h3><p>Visits are encrypted on the laptop, never backed up to the cloud, and deleted on your schedule.</p></div>
         <div class="plan"><h3>iPhone and iPad</h3><p>Record from a phone or tablet, with notes written on the device. Coming soon.</p></div>
       </div>
@@ -277,9 +278,9 @@ footer .sp{margin-left:auto}
     ["mic", "One-click recording", "Consent switch, live waveform, pause and timer. You can also drag in a file or paste a transcript."],
     ["lock", "Offline by default", "Speech recognition runs on the laptop itself. Nothing leaves the building unless you turn on a cloud AI."],
     ["spark", "Claude when you want it", "Turn on Claude in settings for higher-quality notes, or keep everything offline."],
-    ["copy", "Section-by-section copy", "Copy just the Plan or just the Assessment straight into the matching EHR field."],
+    ["copy", "Beside your EMR", "The Chrome extension opens QuillBird in a side panel. Insert the Subjective, Objective, Assessment and Plan straight into the matching boxes in your EMR."],
     ["clock", "Automatic retention", "Visits are purged after 30 days by default. Audio is never stored."],
-    ["box", "Installs like any app", "A normal Mac or Windows app. No servers, no IT project, no command line."],
+    ["box", "Installs like any app", "A normal app for Mac, Windows and Chromebook. No servers, no IT project, no command line."],
     ["key", "Secure by design", "Individual accounts, two-factor sign-in, auto sign-out, encrypted notes and a tamper-evident audit log."],
     ["phone", "Your look, everywhere", "Minimal light and dark themes, a color wheel for your accent, and a layout that works on phones."],
   ];
@@ -297,10 +298,11 @@ footer .sp{margin-left:auto}
   const faq = [
     ["Where does patient data go?", "Nowhere outside your clinic. QuillBird runs on your laptop: audio is transcribed on the computer and deleted, and transcripts and notes are encrypted on its disk. We never receive your patients' data. If you turn on Claude for notes, the transcript is sent to Anthropic under your own agreement with them."],
     ["Is it HIPAA compliant?", "Software alone can't be HIPAA compliant; how it's used is what counts. QuillBird implements the HIPAA Security Rule's technical safeguards: individual accounts, two-factor sign-in, automatic sign-out, AES-256 encryption at rest and a tamper-evident audit log, and it never stores audio. Your practice still needs its own risk analysis and policies."],
-    ["What computer do I need?", "A recent Mac (Apple silicon) or Windows 10/11 laptop with 8 GB of memory or more. A 40-second clip transcribes in a few seconds on a typical laptop."],
+    ["What computer do I need?", "A recent Mac (Apple silicon), a Windows 10/11 laptop, or a Chromebook that can run Linux apps, with 8 GB of memory or more. A 40-second clip transcribes in a few seconds on a typical laptop."],
     ["How good are the notes?", "With Claude, notes are strong drafts; fully offline notes depend on the local model you choose. Either way, every note is a draft: a clinician must review and edit it before it enters the record."],
     ["Does it integrate with my EHR?", "Today you copy the note, or one section at a time, into your EHR. Direct EHR export is on our roadmap."],
     ["Does it handle orthopedic, neuro, pediatric and pelvic health PT?", "The templates follow standard PT documentation and capture whatever was said in the session. We add clinic-specific templates (for example pelvic health or vestibular) on request."],
+    ["Does it work with my EMR?", "If your EMR runs in a web browser, yes: the QuillBird Chrome extension inserts each section of the note into the matching text box. For other EMRs, copy a section and paste it."],
     ["Does it pick CPT codes?", "No. QuillBird lists each intervention with the minutes spent, so billing is quick, but the therapist assigns the codes. That keeps your documentation defensible in an audit."],
   ];
   document.getElementById("faq-list").innerHTML = faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
