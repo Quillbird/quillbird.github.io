@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download QuillBird</title>
+<meta name="description" content="Download the QuillBird app for Mac, Windows and Chromebook, and the Chrome extension.">
+<!-- Not linked from the home page yet: for customers and reviewers with the link. -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Figtree";src:url("assets/figtree-latin.woff2") format("woff2");font-weight:400 800;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0a0a);--ink:light-dark(#0a0a0a,#f5f5f5);--muted:light-dark(#5c5f66,#a3a3a3);--line:light-dark(#e3e5e9,#262626);--sunk:light-dark(#f5f6f8,#141414);--brand:#1f5fd6;--font:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font)}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.01em;text-decoration:none;color:inherit}
+main{padding:56px 0 80px}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.08;letter-spacing:-.025em;margin:0}
+h2{font-size:24px;letter-spacing:-.015em;margin:56px 0 14px}
+h3{font-size:19px;letter-spacing:-.01em;margin:0}
+p{margin:0}
+.lede{color:var(--muted);font-size:19px;margin-top:12px;max-width:640px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.card.mine{border:2px solid var(--brand)}
+.card .os{display:flex;align-items:center;gap:10px}
+.card .os svg{width:26px;height:26px;flex:none}
+.card .yours{margin-left:auto;font-size:12px;font-weight:700;color:#fff;background:var(--brand);padding:2px 9px;border-radius:999px;white-space:nowrap}
+.card .req{color:var(--muted);font-size:15px;flex:1}
+.card .btn{align-self:flex-start}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;background:var(--brand);color:#fff;border:1px solid var(--brand)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.alt{font-size:14px;color:var(--muted)}
+.alt a{color:var(--brand)}
+.version{margin-top:18px;color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.steps .card{background:var(--sunk);border-color:transparent}
+ol{margin:0;padding-left:20px}
+li{margin:4px 0}
+code{font-size:14px;background:var(--sunk);padding:1px 6px;border-radius:6px}
+.note{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--sunk);font-size:15px;color:var(--muted)}
+a{color:var(--brand)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">QuillBird</a></div></header>
+<main class="wrap">
+  <h1>Download QuillBird</h1>
+  <p class="lede">Install the QuillBird app on each computer your clinicians use, then add the Chrome extension to work right beside your EMR.</p>
+
+  <div class="grid" id="apps">
+    <div class="card" data-os="mac">
+      <div class="os"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.3zM13.9 5.3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><h3>Mac</h3><span class="yours" hidden>Your computer</span></div>
+      <p class="req">macOS 12 or later, Apple silicon (M1 or newer). 8 GB of memory recommended.</p>
+      <a class="btn" data-file="QuillBird-macOS.dmg" href="#">Download for Mac</a>
+    </div>
+    <div class="card" data-os="windows">
+      <div class="os"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg><h3>Windows</h3><span class="yours" hidden>Your computer</span></div>
+      <p class="req">Windows 10 or 11, 64-bit. 8 GB of memory recommended. No administrator rights needed.</p>
+      <a class="btn" data-file="QuillBird-Windows-Setup.exe" href="#">Download for Windows</a>
+    </div>
+    <div class="card" data-os="chromeos">
+      <div class="os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5h8.6M8.97 13.75 4.66 6.3M15.03 13.75l-4.31 7.46"/></svg><h3>Chromebook</h3><span class="yours" hidden>Your computer</span></div>
+      <p class="req">A Chromebook that can run Linux apps. Most Chromebooks use Intel or AMD; a few use ARM (MediaTek, Qualcomm).</p>
+      <a class="btn" data-file="QuillBird-Chromebook-x64.deb" href="#">Download for Chromebook</a>
+      <p class="alt">ARM Chromebook? <a data-file="QuillBird-Chromebook-arm64.deb" href="#">Download the ARM version</a></p>
+    </div>
+  </div>
+  <p class="version" id="version">Checking for the latest version…</p>
+
+  <h2>Chrome extension</h2>
+  <div class="card">
+    <h3>QuillBird for Chrome</h3>
+    <p class="muted">QuillBird in a side panel next to your EMR: record the session, then insert each section of the note into your EMR with one click. Works in Chrome and Microsoft Edge on Mac, Windows and Chromebook. Install the app above first.</p>
+    <div><a class="btn" id="ext-btn" href="#" hidden>Add to Chrome</a></div>
+    <p class="muted small" id="ext-soon">Coming soon to the Chrome Web Store.</p>
+  </div>
+
+  <h2>Installing</h2>
+  <div class="steps">
+    <div class="card">
+      <h3>Mac</h3>
+      <ol>
+        <li>Open <b>QuillBird-macOS.dmg</b> and drag QuillBird to <b>Applications</b>.</li>
+        <li>Open QuillBird from Applications.</li>
+        <li>If macOS says it can't check the app, open <b>System Settings › Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. You only need to do this once.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>Windows</h3>
+      <ol>
+        <li>Run <b>QuillBird-Windows-Setup.exe</b>.</li>
+        <li>If Windows shows "Windows protected your PC", click <b>More info › Run anyway</b>.</li>
+        <li>Open QuillBird from the Start menu.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>Chromebook</h3>
+      <ol>
+        <li>Turn on Linux once: <b>Settings › About ChromeOS › Developers › Linux development environment › Set up</b>.</li>
+        <li>Open the downloaded file in the <b>Files</b> app and choose <b>Install</b>.</li>
+        <li>Open QuillBird from the launcher's <b>Linux apps</b> folder.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="note">The first time QuillBird opens, its window shows a one-time <b>setup code</b> and your browser opens the setup page. Enter the code and create the administrator account. Then add a user for each clinician in <b>Settings › Users</b>, and choose how notes are written in <b>Settings › AI</b>.</p>
+  <p class="note">The security prompts above appear because this early version isn't signed with Apple and Microsoft certificates yet. QuillBird runs only on your computer and doesn't send patient data to us.</p>
+</main>
+<footer><div class="wrap">© 2026 QuillBird. All rights reserved. · <a href="privacy.html">Privacy</a></div></footer>
+<script>
+  // Set this to the Chrome Web Store link once the extension is approved.
+  const EXTENSION_URL = "";
+
+  const REPO = "Quillbird/quillbird.github.io";
+  const fileUrl = (name) => `https://github.com/${REPO}/releases/latest/download/${name}`;
+
+  if (EXTENSION_URL) {
+    const b = document.getElementById("ext-btn");
+    b.href = EXTENSION_URL;
+    b.hidden = false;
+    document.getElementById("ext-soon").hidden = true;
+  }
+
+  // Highlight the visitor's own computer.
+  const ua = navigator.userAgent;
+  const mine = /CrOS/.test(ua) ? "chromeos" : /Mac/.test(ua) && !/iPhone|iPad/.test(ua) ? "mac" : /Windows/.test(ua) ? "windows" : null;
+  if (mine) {
+    const card = document.querySelector(`[data-os="${mine}"]`);
+    card.classList.add("mine");
+    card.querySelector(".yours").hidden = false;
+    card.parentElement.prepend(card);
+  }
+
+  // Links always point at the latest release; the version and sizes come from GitHub's API.
+  const links = document.querySelectorAll("[data-file]");
+  links.forEach((a) => (a.href = fileUrl(a.dataset.file)));
+  const version = document.getElementById("version");
+  fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: "application/vnd.github+json" } })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((rel) => {
+      const sizes = Object.fromEntries((rel.assets || []).map((a) => [a.name, a.size]));
+      links.forEach((a) => {
+        if (!(a.dataset.file in sizes)) a.setAttribute("aria-disabled", "true");
+        else if (a.classList.contains("btn")) {
+          const size = document.createElement("p");
+          size.className = "alt";
+          size.textContent = `${Math.round(sizes[a.dataset.file] / 1048576)} MB · version ${String(rel.tag_name).replace(/^v/, "")}`;
+          a.after(size);
+        }
+      });
+      const date = new Date(rel.published_at).toLocaleDateString([], { year: "numeric", month: "long", day: "numeric" });
+      version.textContent = `Released ${date}.`;
+    })
+    .catch((status) => {
+      if (status === 404) {
+        links.forEach((a) => a.setAttribute("aria-disabled", "true"));
+        version.textContent = "Downloads will appear here shortly.";
+      } else {
+        version.textContent = "";
+      }
+    });
+</script>
+</body>
+</html>
