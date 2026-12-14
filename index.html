@@ -116,6 +116,9 @@ p{margin:0}
 .price .amt{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
 .price .amt small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0}
 .price p{margin:0;color:var(--muted);font-size:15px}
+.price .pay{margin-top:auto;align-self:flex-start}
+.price.best .pay{background:var(--brand)}
+.price p{flex:0}
 .fine{margin-top:18px;color:var(--muted);font-size:15px;text-align:center}
 
 /* faq */
@@ -234,11 +237,11 @@ footer .sp{margin-left:auto}
       <h2>Get QuillBird for your clinic</h2>
       <p class="lede" style="margin-top:14px">Simple pricing per clinician. Updates, new templates and support are included. Tell us about your practice and we'll set up a demo.</p>
       <div class="prices">
-        <div class="price"><h3>Monthly</h3><div class="amt">$69<small> / clinician / month</small></div><p>Cancel anytime.</p></div>
-        <div class="price best"><span class="tag">Best value</span><h3>Yearly</h3><div class="amt">$49<small> / clinician / month</small></div><p>Billed $588 a year. Save 29%.</p></div>
-        <div class="price"><h3>Founding clinics</h3><div class="amt">$39<small> / clinician / month</small></div><p>For our first 10 clinics, locked in for the first year, in exchange for your feedback.</p></div>
+        <div class="price"><h3>Monthly</h3><div class="amt">$69<small> / clinician / month</small></div><p>Cancel anytime.</p><a class="btn coral pay" data-plan="monthly" href="#" hidden>Subscribe</a></div>
+        <div class="price best"><span class="tag">Best value</span><h3>Yearly</h3><div class="amt">$49<small> / clinician / month</small></div><p>Billed $588 a year. Save 29%.</p><a class="btn coral pay" data-plan="yearly" href="#" hidden>Subscribe</a></div>
+        <div class="price"><h3>Founding clinics</h3><div class="amt">$39<small> / clinician / month</small></div><p>For our first 10 clinics, locked in for the first year, in exchange for your feedback.</p><a class="btn coral pay" data-plan="founding" href="#" hidden>Claim a founding spot</a></div>
       </div>
-      <p class="fine">Optional setup and staff training: $199 per clinic. Notes can be written offline at no extra cost, or with Claude through your clinic's own Anthropic account, which Anthropic bills directly (typically a few cents per note).</p>
+      <p class="fine">Optional setup and staff training: $199 per clinic<span id="setup-pay" hidden> (<a href="#">add it here</a>)</span>. Notes can be written offline at no extra cost, or with Claude through your clinic's own Anthropic account, which Anthropic bills directly (typically a few cents per note).</p>
       <div class="plans">
         <div class="plan"><h3>Desktop app</h3><p>Mac, Windows and Chromebook. Installs in minutes and runs offline. Each clinician signs in with their own account.</p></div>
         <div class="plan"><h3>Chrome extension</h3><p>QuillBird in a side panel next to your EMR. Record, then insert each section of the note with one click.</p></div>
@@ -304,6 +307,25 @@ footer .sp{margin-left:auto}
     `<div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join("");
 
   // Set this to a mailto: link or a booking page to show the "Request a demo" button.
+  // Stripe payment links, one per plan (Stripe dashboard › Payment links). Leave a link empty to
+  // hide its button. Turn on "Let customers adjust quantity" so clinics choose how many clinicians,
+  // and set "After payment" to redirect to https://quillbird.github.io/download.html?welcome=1
+  const PAYMENT_LINKS = {
+    monthly: "",
+    yearly: "",
+    founding: "",
+    setup: "",
+  };
+  document.querySelectorAll(".pay").forEach((a) => {
+    const url = PAYMENT_LINKS[a.dataset.plan];
+    if (url) { a.href = url; a.hidden = false; }
+  });
+  if (PAYMENT_LINKS.setup) {
+    const s = document.getElementById("setup-pay");
+    s.querySelector("a").href = PAYMENT_LINKS.setup;
+    s.hidden = false;
+  }
+
   const CONTACT = "mailto:abburnell10@outlook.com?subject=QuillBird%20demo%20request";
   if (CONTACT) {
     const btn = document.getElementById("contact-btn");
