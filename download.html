@@ -151,8 +151,15 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
     .then((rel) => {
       const sizes = Object.fromEntries((rel.assets || []).map((a) => [a.name, a.size]));
       links.forEach((a) => {
-        if (!(a.dataset.file in sizes)) a.setAttribute("aria-disabled", "true");
-        else if (a.classList.contains("btn")) {
+        if (!(a.dataset.file in sizes)) {
+          a.setAttribute("aria-disabled", "true");
+          if (a.classList.contains("btn")) {
+            const soon = document.createElement("p");
+            soon.className = "alt";
+            soon.textContent = "Coming soon. Email us and we'll send it when it's ready.";
+            a.after(soon);
+          }
+        } else if (a.classList.contains("btn")) {
           const size = document.createElement("p");
           size.className = "alt";
           size.textContent = `${Math.round(sizes[a.dataset.file] / 1048576)} MB · version ${String(rel.tag_name).replace(/^v/, "")}`;
